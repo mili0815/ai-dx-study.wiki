@@ -31,6 +31,7 @@ for i in range(1, 11):
 # 결과를 출력한다
 print("1부터 10까지의 합:", total)
 
+
   - Gemini 답변:
 ```paython
 # 결과를 저장할 변수를 0으로 초기화합니다.
