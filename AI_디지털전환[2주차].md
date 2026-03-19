@@ -30,3 +30,16 @@ for i in range(1, 11):
 
 # 결과를 출력한다
 print("1부터 10까지의 합:", total)
+  - Gemini 답변:
+```paython
+# 결과를 저장할 변수를 0으로 초기화합니다.
+total = 0
+
+# range(1, 11)은 1부터 10까지의 숫자를 의미합니다.
+# (마지막 숫자인 11은 포함되지 않아요!)
+for i in range(1, 11):
+    total = total + i  # 기존 total에 새로운 숫자 i를 더해서 다시 total에 저장합니다.
+    # 위 코드는 total += i 라고 짧게 쓸 수도 있어요.
+
+# 최종 결과를 출력합니다.
+print("1부터 10까지의 합은:", total)
