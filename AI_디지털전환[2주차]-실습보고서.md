@@ -261,3 +261,4 @@ Claude 답변
   - 심리적 안정과 신체 건강을 동시에 챙기고자 하는 사용자
   - 깊이 있고 구체적인 조언을 원하는 전문가 및 중급 이상 사용자
   - 생활습관 전반에 걸친 체계적 개선을 목표로 할 때
+![shutterstock_2142366385](https://github.com/user-attachments/assets/184fe17b-922c-43c8-aa31-fb0642304f78)
