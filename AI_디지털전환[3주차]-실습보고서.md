@@ -19,7 +19,7 @@
 결론
 - 이 모델은 포켓몬의 타입 개념을 학습한 것이 아니라, 학습 데이터의 색상 패턴에 의존해 분류한다. 따라서 색상이 다른 타입과 유사한 포켓몬은 오분류될 수 있다.
 
-###Activity 3: 과일 분류 AI 만들기
+# Activity 3: 과일 분류 AI 만들기
 <img width="1337" height="813" alt="image" src="https://github.com/user-attachments/assets/9010f543-c2fc-4308-9e90-b4737ee65079" />
 <img width="1451" height="797" alt="image" src="https://github.com/user-attachments/assets/9d91a248-5dfc-470f-8a40-7d8b0bf76b46" />
 
