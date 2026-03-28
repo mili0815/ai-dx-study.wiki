@@ -1,6 +1,7 @@
 # Activity 2: 포켓몬 AI 
 <img width="1397" height="771" alt="image" src="https://github.com/user-attachments/assets/d1e84cc2-ede1-4159-9bf0-306665de6247" />
-###AI가 포켓몬 타입을 구분하는 방법
+
+## AI가 포켓몬 타입을 구분하는 방법
 학습방식
 - Teachable MeChine은 각 타입별 포켓몬 이미지 15장을 학습해 색상과 형태 패턴을 분류 기준으로 사용했다.
 
