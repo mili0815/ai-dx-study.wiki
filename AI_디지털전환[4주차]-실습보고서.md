@@ -1,4 +1,11 @@
 # 실습1: 토큰화 체험
+### 영어 문자 입력 후 토큰 수 확인
+<img width="300" height="200" alt="image" src="https://github.com/user-attachments/assets/374d9606-a97e-410a-a327-7eb77747bda6" />
+### 
+<img width="300" height="200" alt="image" src="https://github.com/user-attachments/assets/57bc73e3-1d8c-4c53-a7f9-a1d2e10782a7" />
+### 
+<img width="300" height="200" alt="image" src="https://github.com/user-attachments/assets/a985272d-8327-4985-8ce3-175ebd0901d0" />
+<img width="300" height="200" alt="image" src="https://github.com/user-attachments/assets/98810339-0132-4f3c-82ad-b7e38dbf472b" />
 
 # 실습2: ChatGPT 환각 테스트
 ### 가짜 책 정보 - 존재하지 않는 책 제목으로 질문
