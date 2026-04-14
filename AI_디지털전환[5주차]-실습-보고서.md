@@ -29,6 +29,7 @@ ChatGPT와 다른 점 3가지
 # 실습2: 긴문서분석
 ## Step 1: PDF 문서 업로드
 (AI 디지털전환 6주차 수업 pdf(1차시,2차시)
+
 ## Step 2:  문서 요약 요청 
 ### 1. 전체 내용 3줄 요약
 > Claude는 Anthropic이 개발한 AI로, Constitutional AI 방식을 통해 안전성과 정직함을 핵심 가치로 삼는다. Claude Opus 4.5는 200K 토큰 컨텍스트와 SWE-bench 1위의 코딩 능력을 갖추고 있으며, Computer Use 기능으로 직접 컴퓨터 조작도 가능하다. ChatGPT와 비교 시 코딩·논리 분석·안전성은 Claude가, 창의적 글쓰기·이미지 생성·한국어·최신 정보는 ChatGPT가 강점을 가지며, 상황에 맞는 AI를 선택하는 것이 핵심이다.
@@ -52,7 +53,7 @@ Constitutional AI / 200K 토큰 컨텍스트 / SWE-bench / Computer Use / AI 도
 작동 원리 (3단계)
 1. AI가 응답 생성
 2. 헌법 원칙에 따라 자체 평가 (해롭지 않은가? 정직한가?)
-3.원칙 위반 시 스스로 수정
+3. 원칙 위반 시 스스로 수정
 
 핵심 원칙 3H
 | 원칙 | 내용 |
