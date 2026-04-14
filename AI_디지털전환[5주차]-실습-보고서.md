@@ -44,3 +44,166 @@ Constitutional AI / 200K 토큰 컨텍스트 / SWE-bench / Computer Use / AI 도
 - AI 선택 기준으로 긴 문서 분석·복잡한 코딩·논리적 분석·안전성이 중요한 상황에서는 Claude, 창의적 글쓰기·이미지 생성·최신 정보·한국어 자연스러움이 필요할 때는 ChatGPT가 적합하다.
 ### 4. 배울 수있는점
 > AI 도구를 하나만 고집하지 말고 각 도구의 강점을 파악해 상황에 맞게 선택하는 능력이 중요하다. 특히 보안·금융 등 민감한 분야에서는 Constitutional AI 기반의 안전성이 높은 Claude가 더 적합할 수 있다는 점도 기억해두면 좋다.
+
+## 문서 기반 Q&A
+### 이 문서에서 Constitutional AI에 대해 어떻게 설명하고 있나요?
+정의AI에게 헌법처럼 따라야 할 원칙을 주고 스스로 학습하게 하는 방식으로, 사람의 직접적인 피드백 의존도를 줄이면서도 안전한 AI를 구현하는 훈련 방법이다.
+
+작동 원리 (3단계)
+1. AI가 응답 생성
+2. 헌법 원칙에 따라 자체 평가 (해롭지 않은가? 정직한가?)
+3.원칙 위반 시 스스로 수정
+
+핵심 원칙 3H
+| 원칙 | 내용 |
+|------|------|
+| Helpful | 사용자에게 진정으로 도움이 되는 응답 |
+| Harmless | 해로운 내용, 위험한 정보 생성 거부 |
+| Honest | 불확실하면 모른다고 인정, 환각 최소화 |
+
+###  이문서의주장에반대할수있는논점은무엇일까요?
+> 문서는 전반적으로 Claude의 강점을 부각하고 있는데, 반론을 몇 가지 제기할 수 있어요.
+① "코딩은 Claude가 최강"에 대한 반론
+SWE-bench는 특정 유형의 벤치마크일 뿐이고, 실제 개발 현장에서는 GPT의 방대한 플러그인 생태계와 GitHub Copilot 연동이 더 실용적일 수 있다. 벤치마크 점수 = 실무 우위라고 단정하기 어렵다.
+② "안전성 = Constitutional AI"에 대한 반론
+Constitutional AI가 안전성을 보장한다고 하지만, AI 스스로 윤리 원칙을 평가하고 수정하는 방식이 실제로 얼마나 신뢰 가능한지는 여전히 연구 중인 영역이다. ChatGPT도 지속적으로 안전장치를 강화하고 있어 격차가 줄어들고 있다.
+③ "한국어는 ChatGPT가 더 좋다"에 대한 반론
+슬라이드 작성 시점 기준이라 현재(2026년)는 Claude의 한국어 능력도 상당히 향상되었고, 실제 체감 차이는 크지 않을 수 있다.
+④ "상황에 맞는 AI를 선택하라"는 주장 자체에 대한 반론
+두 가지 AI를 모두 유료로 구독하면 월 $40 이상의 비용이 발생한다. 비용 대비 효율을 따지면 하나를 깊게 익히는 전략이 더 현실적일 수 있다.
+
+# 실습3: 코딩보조심화-코드생성
+## 복잡한프로그램생성요청
+### Python으로 할 일 관리 프로그램(To-Do List)을 만들어줘.
+요구사항:
+1. 할 일 추가
+2. 할 일 목록 보기
+3. 할 일 완료 표시
+4. 할 일 삭제
+5. 파일에 저장하고 불러오기 (JSON)
+* 조건: 함수로 모듈화, 예외 처리 포함, 상세한 주석, 사용자 친화적인 메뉴 인터페이스
+
+```
+import json
+import os
+
+TODO_FILE = "todos.json"
+
+# ─────────────────────────────────
+# 파일 입출력 함수
+# ─────────────────────────────────
+
+def load_todos():
+    """JSON 파일에서 할 일 목록을 불러온다."""
+    if not os.path.exists(TODO_FILE):
+        return []
+    try:
+        with open(TODO_FILE, "r", encoding="utf-8") as f:
+            return json.load(f)
+    except (json.JSONDecodeError, IOError):
+        print("⚠️  파일을 불러오는 중 오류가 발생했습니다. 빈 목록으로 시작합니다.")
+        return []
+
+def save_todos(todos):
+    """할 일 목록을 JSON 파일에 저장한다."""
+    try:
+        with open(TODO_FILE, "w", encoding="utf-8") as f:
+            json.dump(todos, f, ensure_ascii=False, indent=2)
+    except IOError:
+        print("⚠️  파일 저장 중 오류가 발생했습니다.")
+
+# ─────────────────────────────────
+# 핵심 기능 함수
+# ─────────────────────────────────
+
+def add_todo(todos):
+    """새로운 할 일을 추가한다."""
+    task = input("추가할 할 일을 입력하세요: ").strip()
+    if not task:
+        print("⚠️  내용을 입력해주세요.")
+        return
+    todos.append({"task": task, "done": False})
+    save_todos(todos)
+    print(f"✅ '{task}' 추가 완료!")
+
+def view_todos(todos):
+    """할 일 목록을 출력한다."""
+    if not todos:
+        print("📋 할 일이 없습니다.")
+        return
+    print("\n📋 할 일 목록")
+    print("─" * 30)
+    for i, item in enumerate(todos, 1):
+        status = "✔" if item["done"] else "○"
+        print(f"  {i}. [{status}] {item['task']}")
+    print("─" * 30)
+
+def complete_todo(todos):
+    """선택한 할 일을 완료 처리한다."""
+    view_todos(todos)
+    if not todos:
+        return
+    try:
+        num = int(input("완료할 번호를 입력하세요: "))
+        if 1 <= num <= len(todos):
+            todos[num - 1]["done"] = True
+            save_todos(todos)
+            print(f"✅ '{todos[num - 1]['task']}' 완료 처리!")
+        else:
+            print("⚠️  올바른 번호를 입력하세요.")
+    except ValueError:
+        print("⚠️  숫자를 입력하세요.")
+
+def delete_todo(todos):
+    """선택한 할 일을 삭제한다."""
+    view_todos(todos)
+    if not todos:
+        return
+    try:
+        num = int(input("삭제할 번호를 입력하세요: "))
+        if 1 <= num <= len(todos):
+            removed = todos.pop(num - 1)
+            save_todos(todos)
+            print(f"🗑️  '{removed['task']}' 삭제 완료!")
+        else:
+            print("⚠️  올바른 번호를 입력하세요.")
+    except ValueError:
+        print("⚠️  숫자를 입력하세요.")
+
+# ─────────────────────────────────
+# 메인 메뉴
+# ─────────────────────────────────
+
+def main():
+    """프로그램 진입점 - 메뉴를 반복 출력한다."""
+    todos = load_todos()
+    print("📝 To-Do List 프로그램에 오신 걸 환영합니다!")
+
+    while True:
+        print("\n======= 메뉴 =======")
+        print("  1. 할 일 추가")
+        print("  2. 할 일 목록 보기")
+        print("  3. 할 일 완료 표시")
+        print("  4. 할 일 삭제")
+        print("  0. 종료")
+        print("====================")
+
+        choice = input("번호를 선택하세요: ").strip()
+
+        if choice == "1":
+            add_todo(todos)
+        elif choice == "2":
+            view_todos(todos)
+        elif choice == "3":
+            complete_todo(todos)
+        elif choice == "4":
+            delete_todo(todos)
+        elif choice == "0":
+            print("👋 프로그램을 종료합니다.")
+            break
+        else:
+            print("⚠️  올바른 번호를 입력하세요.")
+
+if __name__ == "__main__":
+    main()
+```
