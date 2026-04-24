@@ -60,7 +60,7 @@ Gemini vs ChatGPT vs Claude 차이점 비교
  - 주의 사항: 서울을 포함한 중부 내륙에 건조주의보가 내려져 있으니 화재 예방에 유의하세요.
 
 #실습 2: 멀티모달 - 이미지 분석
-##Step 1: 이미지 업로드 기록
+## Step 1: 이미지 업로드 기록
 <img width="200" height="150" alt="image" src="https://github.com/user-attachments/assets/3cb22ed3-3321-4c54-9007-0246c77a56da" />
 
 - 이 이미지를 분석해주세요: 무엇이 있는지,분위기, 읽을 수 있는 정보
@@ -219,3 +219,126 @@ else :
 시간: 주말 10:00 ~ 18:00 (프로그램별 상이)
 가격: 무료 ~ 일부 유료 체험 (약 5,000원 선)
 특징: 전통 놀이 체험, 장용영 수문군 교대 의식 관람 등 조선 시대 문화를 생생하게 체험할 수 있습니다.
+
+> 한세대학교 근처 점심 맛집 TOP 3
+1. 당정손칼국수
+리뷰 평점: ⭐ 4.5 / 5
+특징: 한세대 학생들과 인근 주민들이 가장 많이 찾는 가성비 맛집입니다. 직접 밀어 만든 쫄깃한 면발과 깊은 국물 맛이 일품입니다.
+추천 메뉴: 손칼국수, 해물파전
+장점: 양이 매우 푸짐하여 '과잠' 입고 온 학생들 사이에서 배불리 먹기 좋은 곳으로 유명합니다.
+2. 도쿄라멘 (당정점)
+리뷰 평점: ⭐ 4.3 / 5
+특징: 학교 정문 근처에서 가볍고 빠르게 일본식 라멘을 즐길 수 있는 곳입니다. 키오스크 주문 방식으로 바쁜 강의 시간 사이 점심에 최적화되어 있습니다.
+추천 메뉴: 돈코츠라멘, 소유라멘
+장점: 가격대가 저렴해 대학생 주머니 사정에 딱 맞으며, 혼밥하기에도 아주 편안한 분위기입니다.
+3. 알촌 (한세대점)
+리뷰 평점: ⭐ 4.2 / 5
+특징: 알밥 전문점으로, 매콤한 정도를 선택할 수 있어 입맛에 따라 골라 먹는 재미가 있습니다.
+추천 메뉴: 약매알밥 (약간 매운맛), 치즈알밥
+장점: 메뉴가 굉장히 빨리 나오기 때문에 "다음 강의까지 30분밖에 안 남았다" 할 때 가장 신뢰할 수 있는 선택지입니다.
+점심시간 이용 팁:
+대부분의 식당이 12:00 ~ 13:00 사이에는 학생들로 매우 붐빕니다. 수업이 일찍 끝나는 날이라면 11시 40분쯤 미리 움직이는 것이 웨이팅을 줄이는 방법입니다.
+공부하다가 머리를 식히고 싶다면, 식사 후 당정역 방향 산책로를 가볍게 걷는 것도 추천드려요!
+혹시 특정 메뉴(예: 제육볶음, 돈가스 등)가 더 당기신다면 말씀해 주세요. 추가로 리스트업 해드릴게요! 😊
+
+# 실습 4: 3대AI 종합비교
+## 동일 질문 비교
+- 2025-2026년에 출시된 주요 AI 모델들을 시간순으로 정리해주세요
+ChatGPT
+> 아래는 2025년~2026년 4월 24일 기준, 널리 언급된 주요 생성형 AI/LLM 모델을 출시일 순서로 정리한 표입니다. 완전한 전체 목록은 아니고, 시험/레포트에 쓰기 좋은 “대표 모델” 중심입니다.
+시기 | 회사 | 모델 | 핵심 특징
+-- | -- | -- | --
+2025.01.20 | DeepSeek | DeepSeek-R1 | 오픈소스 계열 추론 모델로 큰 주목을 받음. DeepSeek 공식 릴리스 목록에 R1 출시일이 2025년 1월 20일로 정리되어 있음. (DeepSeek API Docs)
+2025.02.19 | xAI | Grok 3 Beta | xAI의 고급 추론 모델. 공식 페이지에서 “가장 진보한 모델”로 소개됨. (xAI)
+2025.02.24 | Anthropic | Claude 3.7 Sonnet | 하이브리드 추론 모델. 빠른 응답과 확장 사고 모드를 함께 제공. (Anthropic)
+2025.02.27 | OpenAI | GPT-4.5 | GPT 계열의 대형 채팅 모델 연구 프리뷰. OpenAI는 “가장 큰 GPT 모델”로 소개함. (OpenAI)
+2025.03.25 | Google DeepMind | Gemini 2.5 Pro Experimental | Gemini 2.5 시대 시작. 추론 능력을 강화한 “thinking model” 계열. (blog.google)
+2025.04.05 | Meta | Llama 4 Scout / Maverick | 멀티모달·MoE 구조의 Llama 4 계열. Meta가 Llama 4 herd를 공개함. (메타 AI)
+2025.04.14 | OpenAI | GPT-4.1 | API용 모델. 코딩, 지시 따르기, 긴 컨텍스트 성능 개선. (OpenAI)
+2025.04.16 | OpenAI | o3 / o4-mini | OpenAI의 추론 모델 계열. o3는 고성능 추론, o4-mini는 더 가볍고 빠른 모델 성격. (OpenAI)
+2025.05.07 | Mistral AI | Mistral Medium 3 | 기업용 배포와 비용 효율성을 강조한 모델. (Mistral AI)
+2025.05.22 | Anthropic | Claude Opus 4 / Sonnet 4 | Claude 4 계열. 빠른 응답과 확장 사고를 모두 지원하는 하이브리드 모델. (Anthropic)
+2025.08.07 | OpenAI | GPT-5 | OpenAI의 차세대 통합 모델 계열. 글쓰기, 연구, 분석, 코딩, 문제 해결을 강조. (OpenAI)
+2025.08.21 | DeepSeek | DeepSeek V3.1 | DeepSeek V3 계열 업데이트. 공식 릴리스 목록에 2025년 8월 21일 출시로 표기됨. (DeepSeek API Docs)
+2025.09.29 | Anthropic | Claude Sonnet 4.5 | 코딩, 에이전트 구축, 컴퓨터 사용 능력을 강조한 Sonnet 계열 모델. (Anthropic)
+2025.10.15 | Anthropic | Claude Haiku 4.5 | 더 작고 빠른 모델. Sonnet 4급 코딩 성능을 더 낮은 비용과 빠른 속도로 제공한다고 설명됨. (Anthropic)
+2025.11.12 | OpenAI | GPT-5.1 | GPT-5 계열 업그레이드. 더 자연스러운 대화와 맞춤화 개선을 강조. (OpenAI)
+2025.11.18 | Google | Gemini 3 Pro Preview | Gemini 3 시대 시작. Google 제품 전반에 Gemini 3 Pro 프리뷰 제공. (blog.google)
+2025.11.24 | Anthropic | Claude Opus 4.5 | Opus 계열 고성능 모델. 코딩 에이전트 성능 향상을 강조. (Anthropic)
+2025.12.01 | DeepSeek | DeepSeek V3.2 | DeepSeek 공식 릴리스 목록에 2025년 12월 1일 출시로 표기됨. (DeepSeek API Docs)
+2025.12.11 | OpenAI | GPT-5.2 | GPT-5 계열 업그레이드. ChatGPT와 API에 순차 제공. (OpenAI)
+2026.02.05 | Anthropic | Claude Opus 4.6 | Opus 계열 업그레이드. 코딩, 장기 에이전트 작업, 대규모 코드베이스 작업 개선. (Anthropic)
+2026.02.17 | Anthropic | Claude Sonnet 4.6 | Sonnet 계열 업그레이드. 코딩, 컴퓨터 사용, 장기 추론, 에이전트 계획 능력 강화. (Anthropic)
+2026.02.19 | Google | Gemini 3.1 Pro Preview | Gemini 3 Pro 이후 개선판. 복잡한 에이전트 워크플로우를 위한 프리뷰 모델. (blog.google)
+2026.03.05 | OpenAI | GPT-5.4 | 전문 업무용 프런티어 모델. 추론, 코딩, 에이전트 워크플로우를 통합한 모델로 소개됨. (OpenAI)
+2026.04.16 | Anthropic | Claude Opus 4.7 | 복잡한 추론과 에이전트 코딩에 강한 Anthropic의 고성능 모델. (Anthropic)
+2026.04.23 | OpenAI | GPT-5.5 | 코딩, 연구, 데이터 분석, 문서 작업 등 복잡한 전문 업무를 강조한 최신 GPT 계열 모델. (OpenAI)
+2026.04.24 | DeepSeek | DeepSeek V4 Preview | DeepSeek 공식 릴리스 목록에 2026년 4월 24일 V4 Preview 출시로 표기됨. (DeepSeek API Docs)
+
+| 시기         | 회사              | 모델                              | 핵심 특징                                                                                                |
+| ---------- | --------------- | ------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| 2025.01.20 | DeepSeek        | **DeepSeek-R1**                 | 오픈소스 계열 추론 모델로 큰 주목을 받음. DeepSeek 공식 릴리스 목록에 R1 출시일이 2025년 1월 20일로 정리되어 있음. ([[DeepSeek API Docs](https://api-docs.deepseek.com/news/news250120)][1]) |
+| 2025.02.19 | xAI             | **Grok 3 Beta**                 | [xAI](https://x.ai/news/grok-3)의 고급 추론 모델. 공식 페이지에서 “가장 진보한 모델”로 소개됨. ([xAI][2])                                                 |
+| 2025.02.24 | [Anthropic](https://www.anthropic.com/news/claude-3-7-sonnet?utm_source=chatgpt.com)       | **Claude 3.7 Sonnet**           | 하이브리드 추론 모델. 빠른 응답과 확장 사고 모드를 함께 제공. ([Anthropic][3])                                                |
+| 2025.02.27 | [OpenAI](https://openai.com/index/introducing-gpt-4-5/?utm_source=chatgpt.com)          | **GPT-4.5**                     | GPT 계열의 대형 채팅 모델 연구 프리뷰. OpenAI는 “가장 큰 GPT 모델”로 소개함. ([OpenAI][4])                                   |
+| 2025.03.25 | Google DeepMind | **Gemini 2.5 Pro Experimental** | Gemini 2.5 시대 시작. 추론 능력을 강화한 “thinking model” 계열. ([[blog.google](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-model-thinking-updates-march-2025/?utm_source=chatgpt.com)][5])                                 |
+| 2025.04.05 | Meta            | **Llama 4 Scout / Maverick**    | 멀티모달·MoE 구조의 Llama 4 계열. Meta가 Llama 4 herd를 공개함. ([[메타 AI](https://ai.meta.com/blog/llama-4-multimodal-intelligence/?utm_source=chatgpt.com)][6])                                       |
+| 2025.04.14 | [OpenAI](https://openai.com/index/gpt-4-1/?utm_source=chatgpt.com)          | **GPT-4.1**                     | API용 모델. 코딩, 지시 따르기, 긴 컨텍스트 성능 개선. ([OpenAI][7])                                                     |
+| 2025.04.16 | [OpenAI](https://openai.com/index/introducing-o3-and-o4-mini/)          | **o3 / o4-mini**                | OpenAI의 추론 모델 계열. o3는 고성능 추론, o4-mini는 더 가볍고 빠른 모델 성격. ([OpenAI][8])                                 |
+| 2025.05.07 | [Mistral AI](https://mistral.ai/news/mistral-medium-3)      | **Mistral Medium 3**            | 기업용 배포와 비용 효율성을 강조한 모델. ([Mistral AI][9])                                                            |
+| 2025.05.22 | [Anthropic](https://www.anthropic.com/news/claude-4?utm_source=chatgpt.com)       | **Claude Opus 4 / Sonnet 4**    | Claude 4 계열. 빠른 응답과 확장 사고를 모두 지원하는 하이브리드 모델. ([Anthropic][10])                                       |
+| 2025.08.07 | [OpenAI](https://openai.com/index/introducing-gpt-5/?utm_source=chatgpt.com)          | **GPT-5**                       | OpenAI의 차세대 통합 모델 계열. 글쓰기, 연구, 분석, 코딩, 문제 해결을 강조. ([OpenAI][11])                                     |
+| 2025.08.21 | DeepSeek        | **DeepSeek V3.1**               | DeepSeek V3 계열 업데이트. 공식 릴리스 목록에 2025년 8월 21일 출시로 표기됨. ([[DeepSeek API Docs](https://api-docs.deepseek.com/news/news250120)][1])                       |
+| 2025.09.29 | Anthropic       | **Claude Sonnet 4.5**           | 코딩, 에이전트 구축, 컴퓨터 사용 능력을 강조한 Sonnet 계열 모델. ([[Anthropic](https://www.anthropic.com/news/claude-sonnet-4-5?utm_source=chatgpt.com)][12])                                          |
+| 2025.10.15 | Anthropic       | **Claude Haiku 4.5**            | 더 작고 빠른 모델. Sonnet 4급 코딩 성능을 더 낮은 비용과 빠른 속도로 제공한다고 설명됨. ([[Anthropic](https://www.anthropic.com/news/claude-haiku-4-5)][13])                            |
+| 2025.11.12 | OpenAI          | **GPT-5.1**                     | GPT-5 계열 업그레이드. 더 자연스러운 대화와 맞춤화 개선을 강조. ([[OpenAI](https://openai.com/index/gpt-5-1/?utm_source=chatgpt.com)][14])                                               |
+| 2025.11.18 | Google          | **Gemini 3 Pro Preview**        | Gemini 3 시대 시작. Google 제품 전반에 Gemini 3 Pro 프리뷰 제공. ([[blog.google](https://blog.google/products-and-platforms/products/gemini/gemini-3/)][15])                               |
+| 2025.11.24 | Anthropic       | **Claude Opus 4.5**             | Opus 계열 고성능 모델. 코딩 에이전트 성능 향상을 강조. ([[Anthropic](https://www.anthropic.com/news/claude-opus-4-5?utm_source=chatgpt.com)][16])                                                 |
+| 2025.12.01 | DeepSeek        | **DeepSeek V3.2**               | DeepSeek 공식 릴리스 목록에 2025년 12월 1일 출시로 표기됨. ([[DeepSeek API Docs](https://api-docs.deepseek.com/news/news250120)][1])                                   |
+| 2025.12.11 | OpenAI          | **GPT-5.2**                     | GPT-5 계열 업그레이드. ChatGPT와 API에 순차 제공. ([[OpenAI](https://openai.com/index/introducing-gpt-5-2/?utm_source=chatgpt.com)][17])                                                  |
+| 2026.02.05 | Anthropic       | **Claude Opus 4.6**             | Opus 계열 업그레이드. 코딩, 장기 에이전트 작업, 대규모 코드베이스 작업 개선. ([[Anthropic](https://www.anthropic.com/news/claude-opus-4-6?utm_source=chatgpt.com)][18])                                    |
+| 2026.02.17 | Anthropic       | **Claude Sonnet 4.6**           | Sonnet 계열 업그레이드. 코딩, 컴퓨터 사용, 장기 추론, 에이전트 계획 능력 강화. ([[Anthropic](https://www.anthropic.com/news/claude-sonnet-4-6?utm_source=chatgpt.com)][19])                                 |
+| 2026.02.19 | Google          | **Gemini 3.1 Pro Preview**      | Gemini 3 Pro 이후 개선판. 복잡한 에이전트 워크플로우를 위한 프리뷰 모델. ([[blog.google](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-pro/)][20])                                  |
+| 2026.03.05 | OpenAI          | **GPT-5.4**                     | 전문 업무용 프런티어 모델. 추론, 코딩, 에이전트 워크플로우를 통합한 모델로 소개됨. ([[OpenAI](https://openai.com/index/introducing-gpt-5-4/?utm_source=chatgpt.com)][21])                                      |
+| 2026.04.16 | Anthropic       | **Claude Opus 4.7**             | 복잡한 추론과 에이전트 코딩에 강한 [Anthropic](https://www.anthropic.com/news/claude-opus-4-7)의 고성능 모델. ([Anthropic][22])                                             |
+| 2026.04.23 | [OpenAI](https://openai.com/index/introducing-gpt-5-5/)          | **GPT-5.5**                     | 코딩, 연구, 데이터 분석, 문서 작업 등 복잡한 전문 업무를 강조한 최신 GPT 계열 모델. ([OpenAI][23])                                  |
+| 2026.04.24 | DeepSeek        | **DeepSeek V4 Preview**         | DeepSeek 공식 릴리스 목록에 2026년 4월 24일 V4 Preview 출시로 표기됨. ([[DeepSeek API Docs](https://api-docs.deepseek.com/news/news250120)][1])                        |
+
+[1]: https://api-docs.deepseek.com/news/news250120 "DeepSeek-R1 Release | DeepSeek API Docs"
+[2]: https://x.ai/news/grok-3 "Grok 3 Beta — The Age of Reasoning Agents | xAI"
+[3]: https://www.anthropic.com/news/claude-3-7-sonnet?utm_source=chatgpt.com "Claude 3.7 Sonnet and Claude Code"
+[4]: https://openai.com/index/introducing-gpt-4-5/?utm_source=chatgpt.com "Introducing GPT-4.5"
+[5]: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-model-thinking-updates-march-2025/?utm_source=chatgpt.com "Gemini 2.5: Our most intelligent AI model"
+[6]: https://ai.meta.com/blog/llama-4-multimodal-intelligence/?utm_source=chatgpt.com "The Llama 4 herd: The beginning of a new era of natively ..."
+[7]: https://openai.com/index/gpt-4-1/?utm_source=chatgpt.com "Introducing GPT-4.1 in the API"
+[8]: https://openai.com/index/introducing-o3-and-o4-mini/ "Introducing OpenAI o3 and o4-mini | OpenAI"
+[9]: https://mistral.ai/news/mistral-medium-3 "Medium is the new large. | Mistral AI"
+[10]: https://www.anthropic.com/news/claude-4?utm_source=chatgpt.com "Introducing Claude 4"
+[11]: https://openai.com/index/introducing-gpt-5/?utm_source=chatgpt.com "Introducing GPT-5"
+[12]: https://www.anthropic.com/news/claude-sonnet-4-5?utm_source=chatgpt.com "Introducing Claude Sonnet 4.5"
+[13]: https://www.anthropic.com/news/claude-haiku-4-5 "Introducing Claude Haiku 4.5 \ Anthropic"
+[14]: https://openai.com/index/gpt-5-1/?utm_source=chatgpt.com "GPT-5.1: A smarter, more conversational ChatGPT"
+[15]: https://blog.google/products-and-platforms/products/gemini/gemini-3/ "Gemini 3: Introducing the latest Gemini AI model from Google"
+[16]: https://www.anthropic.com/news/claude-opus-4-5?utm_source=chatgpt.com "Introducing Claude Opus 4.5"
+[17]: https://openai.com/index/introducing-gpt-5-2/?utm_source=chatgpt.com "Introducing GPT-5.2"
+[18]: https://www.anthropic.com/news/claude-opus-4-6?utm_source=chatgpt.com "Introducing Claude Opus 4.6"
+[19]: https://www.anthropic.com/news/claude-sonnet-4-6?utm_source=chatgpt.com "Introducing Claude Sonnet 4.6"
+[20]: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-pro/ "Gemini 3.1 Pro: Announcing our latest Gemini AI model"
+[21]: https://openai.com/index/introducing-gpt-5-4/?utm_source=chatgpt.com "Introducing GPT-5.4"
+[22]: https://www.anthropic.com/news/claude-opus-4-7 "Introducing Claude Opus 4.7 \ Anthropic"
+[23]: https://openai.com/index/introducing-gpt-5-5/ "Introducing GPT-5.5 | OpenAI"
+
+Claude
+<img width="1192" height="5678" alt="image" src="https://github.com/user-attachments/assets/d2bb7ed4-3999-4fcd-9c7b-65e443d6fd69" />
+> 2025~2026년에 출시된 주요 AI 모델들을 시간순으로 정리했습니다. 몇 가지 주목할 만한 흐름을 짚어보면:
+2025년 초 — DeepSeek 충격
+2025년 1월, DeepSeek-R1이 오픈 소스 추론 모델로 등장해 전 세계적 주목을 받으며 AI 업계에 큰 파장을 일으켰습니다. [Times Of AI](https://www.timesofai.com/industry-insights/roundup-of-ai-model-releases-in-2025/)
+2025년 상반기 — 멀티모달·에이전트 경쟁
+4월에는 Meta의 Llama 4가 Scout·Maverick 두 모델로 출시되어 1000만 토큰 컨텍스트 창과 멀티모달 기능을 선보였고, 5월에는 Anthropic이 Claude 4 Opus와 Sonnet을 공개하며 장기 자율 운영 및 Deep Thought 모드를 도입했습니다. [Times Of AI](https://www.timesofai.com/industry-insights/roundup-of-ai-model-releases-in-2025/)
+2025년 8월 — OpenAI GPT-5 등장
+OpenAI는 8월에 GPT-5를 출시하며 코딩과 추론에서 큰 도약을 보였고, 동적 thinking 모드를 통해 환각을 줄이는 방식을 도입했습니다. [Times Of AI](https://www.timesofai.com/industry-insights/roundup-of-ai-model-releases-in-2025/)
+2025년 하반기 — 영상·음성 생성 확산
+OpenAI의 Sora 2, Google의 Veo 3.1 등 영상 생성 모델이 업계 표준 수준으로 도약하며 실용적인 도구로 자리잡았습니다. [ByteByteGo](https://blog.bytebytego.com/p/whats-next-in-ai-five-trends-to-watch)
+2026년 — 추론 모델 심화와 컨텍스트 확장
+2026년 2월에는 Anthropic이 Claude Opus 4.6·Sonnet 4.6을 출시하며 100만 토큰 컨텍스트 창(베타)을 도입했고, Google은 Gemini 3 Deep Think를 선보여 ARC-AGI-2에서 84.6%를 달성했습니다. [Nhlocal](https://nhlocal.github.io/AiTimeline/)
+전반적인 트렌드는 추론 능력 심화, 에이전트 자율성 강화, 컨텍스트 창 대폭 확대, 오픈 소스 모델의 약진으로 요약할 수 있습니다.
