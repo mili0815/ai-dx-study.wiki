@@ -329,7 +329,7 @@ ChatGPT
 [23]: https://openai.com/index/introducing-gpt-5-5/ "Introducing GPT-5.5 | OpenAI"
 
 Claude
-<img width="1192" height="5678" alt="image" src="https://github.com/user-attachments/assets/d2bb7ed4-3999-4fcd-9c7b-65e443d6fd69" />
+<img width="500" height="1000" alt="image" src="https://github.com/user-attachments/assets/d2bb7ed4-3999-4fcd-9c7b-65e443d6fd69" />
 > 2025~2026년에 출시된 주요 AI 모델들을 시간순으로 정리했습니다. 몇 가지 주목할 만한 흐름을 짚어보면:
 2025년 초 — DeepSeek 충격
 2025년 1월, DeepSeek-R1이 오픈 소스 추론 모델로 등장해 전 세계적 주목을 받으며 AI 업계에 큰 파장을 일으켰습니다. [Times Of AI](https://www.timesofai.com/industry-insights/roundup-of-ai-model-releases-in-2025/)
