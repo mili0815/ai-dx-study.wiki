@@ -205,14 +205,12 @@ else :
 시간: 18:00 ~ 21:30 (입장 마감 21:00)
 가격: 성인 1,500원 / 청소년 1,000원 / 어린이 700원 (한복 착용 시 무료)
 특징: 궁궐 곳곳에 아름다운 조형물과 은은한 조명이 설치되어 '인생샷'을 남기기 좋습니다.
-
 수원수목원 '봄 밤빛정원' (인근 연계)
 행궁동에서 차로 15분 거리인 일월·영흥수목원에서도 특별한 야간 행사가 열립니다.
 장소: 일월수목원, 영흥수목원
 시간: 매주 금·토요일 야간 연장 운영 (~21:00)
 가격: 수목원 입장료 (성인 4,000원 / 수원시민 30% 할인)
 특징: 5월 1일부터 시작되는 야간 운영으로, 봄꽃과 조명이 어우러진 산책로를 즐길 수 있습니다.
-
 세계유산 활용프로그램 <수원화성 태평성대>
 가족이나 연인과 함께 직접 참여할 수 있는 체험형 행사입니다.
 장소: 화성행궁 및 행궁광장 일원
@@ -334,10 +332,8 @@ Claude
 2025년 초 — DeepSeek 충격
 2025년 1월, DeepSeek-R1이 오픈 소스 추론 모델로 등장해 전 세계적 주목을 받으며 AI 업계에 큰 파장을 일으켰습니다. [Times Of AI](https://www.timesofai.com/industry-insights/roundup-of-ai-model-releases-in-2025/)
 2025년 상반기 — 멀티모달·에이전트 경쟁
-4월에는 Meta의 Llama 4가 Scout·Maverick 두 모델로 출시되어 1000만 토큰 컨텍스트 창과 멀티모달 기능을 선보였고, 5월에는 Anthropic이 Claude 4 Opus와 Sonnet을 공개하며 장기 자율 운영 및 Deep Thought 모드를 도입했습니다. [Times Of AI](https://www.timesofai.com/industry-insights/roundup-of-ai-model-releases-in-2025/)
-2025년 8월 — OpenAI GPT-5 등장
-OpenAI는 8월에 GPT-5를 출시하며 코딩과 추론에서 큰 도약을 보였고, 동적 thinking 모드를 통해 환각을 줄이는 방식을 도입했습니다. [Times Of AI](https://www.timesofai.com/industry-insights/roundup-of-ai-model-releases-in-2025/)
-2025년 하반기 — 영상·음성 생성 확산
+4월에는 Meta의 Llama 4가 Scout·Maverick 두 모델로 출시되어 1000만 토큰 컨텍스트 창과 멀티모달 기능을 선보였고, 5월에는 Anthropic이 Claude 4 Opus와 Sonnet을 공개하며 장기 자율 운영 및 Deep Thought 모드를 도입했습니다. [Times Of AI](https://www.timesofai.com/industry-insights/roundup-of-ai-model-releases-in-2025/)2025년 8월 — OpenAI GPT-5 등장
+OpenAI는 8월에 GPT-5를 출시하며 코딩과 추론에서 큰 도약을 보였고, 동적 thinking 모드를 통해 환각을 줄이는 방식을 도입했습니다. [Times Of AI](https://www.timesofai.com/industry-insights/roundup-of-ai-model-releases-in-2025/)2025년 하반기 — 영상·음성 생성 확산
 OpenAI의 Sora 2, Google의 Veo 3.1 등 영상 생성 모델이 업계 표준 수준으로 도약하며 실용적인 도구로 자리잡았습니다. [ByteByteGo](https://blog.bytebytego.com/p/whats-next-in-ai-five-trends-to-watch)
 2026년 — 추론 모델 심화와 컨텍스트 확장
 2026년 2월에는 Anthropic이 Claude Opus 4.6·Sonnet 4.6을 출시하며 100만 토큰 컨텍스트 창(베타)을 도입했고, Google은 Gemini 3 Deep Think를 선보여 ARC-AGI-2에서 84.6%를 달성했습니다.
