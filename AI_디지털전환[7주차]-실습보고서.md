@@ -329,7 +329,6 @@ ChatGPT
 [23]: https://openai.com/index/introducing-gpt-5-5/ "Introducing GPT-5.5 | OpenAI"
 
 Claude
-<img width="1000" height="5000" alt="image" src="https://github.com/user-attachments/assets/d2bb7ed4-3999-4fcd-9c7b-65e443d6fd69" />
 > 2025~2026년에 출시된 주요 AI 모델들을 시간순으로 정리했습니다. 몇 가지 주목할 만한 흐름을 짚어보면:
 2025년 초 — DeepSeek 충격
 2025년 1월, DeepSeek-R1이 오픈 소스 추론 모델로 등장해 전 세계적 주목을 받으며 AI 업계에 큰 파장을 일으켰습니다. [Times Of AI](https://www.timesofai.com/industry-insights/roundup-of-ai-model-releases-in-2025/)
@@ -340,8 +339,7 @@ OpenAI는 8월에 GPT-5를 출시하며 코딩과 추론에서 큰 도약을 보
 2025년 하반기 — 영상·음성 생성 확산
 OpenAI의 Sora 2, Google의 Veo 3.1 등 영상 생성 모델이 업계 표준 수준으로 도약하며 실용적인 도구로 자리잡았습니다. [ByteByteGo](https://blog.bytebytego.com/p/whats-next-in-ai-five-trends-to-watch)
 2026년 — 추론 모델 심화와 컨텍스트 확장
-2026년 2월에는 Anthropic이 Claude Opus 4.6·Sonnet 4.6을 출시하며 100만 토큰 컨텍스트 창(베타)을 도입했고, Google은 Gemini 3 Deep Think를 선보여 ARC-AGI-2에서 84.6%를 달성했습니다. [Nhlocal](https://nhlocal.github.io/AiTimeline/)
-전반적인 트렌드는 추론 능력 심화, 에이전트 자율성 강화, 컨텍스트 창 대폭 확대, 오픈 소스 모델의 약진으로 요약할 수 있습니다.
+2026년 2월에는 Anthropic이 Claude Opus 4.6·Sonnet 4.6을 출시하며 100만 토큰 컨텍스트 창(베타)을 도입했고, Google은 Gemini 3 Deep Think를 선보여 ARC-AGI-2에서 84.6%를 달성했습니다.
 
 Gemini
 > 2025년부터 2026년 현재(4월)까지 출시된 주요 AI 모델들을 시간순으로 정리해 드립니다.
@@ -388,14 +386,11 @@ Claude 3.7, Claude 4, GPT-5, DeepSeek-V3.1처럼 빠르게 답할 때와 깊게 
 GPT-5.2, Claude Opus 4.5/4.7, Gemini 3.1 Pro, DeepSeek V4 Preview는 단순 질의응답보다 코딩, 자료 분석, 문서 작성, 도구 사용, 긴 작업을 이어서 수행하는 능력을 강조해. 그래서 이 시기 모델들은 “챗봇”이라기보다 업무를 대신 처리하는 AI 도우미에 가까워졌다고 보면 돼.
 
 Claude
-> 2025~2026년 AI 모델의 흐름을 간략히 정리하면 이렇습니다.
-2025년 1월 — DeepSeek-R1 중국 스타트업이 GPT급 추론 모델을 오픈 소스·저비용으로 공개하며 업계 전체에 충격을 줬습니다. "AI는 막대한 자본만이 할 수 있다"는 통념을 깼습니다.
+> 2025년 1월 — DeepSeek-R1 중국 스타트업이 GPT급 추론 모델을 오픈 소스·저비용으로 공개하며 업계 전체에 충격을 줬습니다. "AI는 막대한 자본만이 할 수 있다"는 통념을 깼습니다.
 2025년 4~5월 — Llama 4 · Claude 4 · Gemini 2.5 Meta는 1000만 토큰 컨텍스트의 오픈 소스 Llama 4를, Anthropic은 7시간 자율 운영이 가능한 Claude Opus 4를, Google은 동적 추론 모드의 Gemini 2.5를 연달아 출시했습니다. AI 에이전트와 멀티모달 경쟁이 본격화된 달들이었습니다.
 2025년 7~8월 — IMO 금메달 · GPT-5 OpenAI와 Google의 모델이 국제수학올림피아드에서 금메달 수준의 성적을 기록했습니다. 이어 GPT-5가 출시되며 GPT-4 시대를 마감했고, OpenAI는 이례적으로 오픈 소스 모델도 공개했습니다.
 2025년 11~12월 — 삼파전 정점 Google Gemini 3.0, OpenAI GPT-5.1, xAI Grok 4.1이 한 달 사이에 쏟아지며 "어느 벤치마크를 보느냐에 따라 1위가 다른" 다자 경쟁 구도가 굳어졌습니다.
 2026년 1~3월 — 에이전트·추론의 완성 Claude Opus 4.6은 100만 토큰 컨텍스트와 멀티 에이전트 협업으로 실제 코딩 벤치마크 1위를 차지했고, Gemini 3 Deep Think는 인간 평균 추론 능력(85%)에 거의 도달한 84.6%를 기록했습니다. GPT-5.4는 박사급 과학 추론에서 인간 전문가를 넘어섰습니다.
-한 문장으로 요약하면, 2025~2026년은 AI가 "도구"에서 "자율적으로 생각하고 일하는 에이전트"로 전환된 시기였습니다.
-
 Gemini
 > 1. OpenAI: GPT-5 시리즈 (Deep Reasoning & Multi-Agent)
 특징: '생각하는 AI'의 완성형입니다. 단순히 다음 단어를 예측하는 수준을 넘어, 복잡한 물리·수학 문제나 암호화 알고리즘을 풀 때 내부적으로 수만 번의 추론 과정을 거치는 'Thinking 엔진'이 탑재되었습니다.
