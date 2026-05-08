@@ -2,24 +2,28 @@
 ## Step 2: 기본 이미지 생성
 ### 프롬프트 시도
 - 간단: 고양이
+
 <img width="300" height="200" alt="_8dd0839f-8799-4a48-b485-2865295d2c36" src="https://github.com/user-attachments/assets/b7a9c7f2-daba-4904-93aa-0efd20058990" />
+
 - 상세: 햇살 비치는 창가에 앉아 있는 귀여운 고양이, 수채화 스타일
 <img width="300" height="200" alt="_d9e964c5-4db8-46ff-a7dd-d9e71c8ee8fc" src="https://github.com/user-attachments/assets/ac78813f-1195-4cfc-aa10-012f41928e92" />
+
 - 창의적: 우주복을 입고 달 위를 걷는 강아지, 사실적 스타일
 <img width="300" height="200" alt="_429fe70d-1ba2-4042-a0c4-7e5389e71f28" src="https://github.com/user-attachments/assets/a57ca065-3be2-41c0-845e-fd0df2e5a873" />
 
 ## Step 3: 스타일 지정
 ### 같은 주제로 다양한 스타일
--  파리 에펠탑, 유화 스타일
+- 파리 에펠탑, 유화 스타일
 <img width="300" height="200" alt="_e5ad0c04-2cf6-4d5a-9ccc-6020ab12306d" src="https://github.com/user-attachments/assets/e8525a98-5c34-4a27-ac3e-7e4f9e13a182" />
--  파리 에펠탑, 미니멀 일러스트
+
+- 파리 에펠탑, 미니멀 일러스트
 <img width="300" height="200" alt="_27486e64-a2f2-43d2-9bbc-b1a686155afd" src="https://github.com/user-attachments/assets/41b0e371-479e-4b35-94cc-2be4d10b2f57" />
 
 # 실습 2: Adobe Firefly 
 ## Step 2: 생성 옵션 조정
 - 종횡비: 정사각형(1:1) / 컨텐츠 타입: 사
 - 스타일: 따뜻한 햇살이 들어오는 카페에서 노트북으로 공부하는 대학생, 감성적인 분위기, 부드러운 조명, 현실적인 사진 스타일
-<img width="300" height="200" alt="Firefly_Gemini Flash_따뜻한 햇살이 들어오는 카페에서 노트북으로 공부하는 대학생, 감성적인 분위기, 부드러운 조명, 현실적인 사진 스타일 398993" src="https://github.com/user-attachments/assets/aa3e612c-566b-4d86-af66-af7629aa61a6" />
+<img width="300" height="200" src="https://github.com/user-attachments/assets/aa3e612c-566b-4d86-af66-af7629aa61a6" />
 
 ## Step 3: 고급 기능
 - 스타일 참조: 참조 이미지 업로드 → 해당 스타일로 새 이미지 생성(16:9)
