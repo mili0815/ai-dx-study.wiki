@@ -21,15 +21,17 @@
 
 # 실습 2: Adobe Firefly 
 ## Step 2: 생성 옵션 조정
-- 종횡비: 정사각형(1:1) / 컨텐츠 타입: 사
+- 종횡비: 정사각형(1:1) / 컨텐츠 타입: 사진
 - 스타일: 따뜻한 햇살이 들어오는 카페에서 노트북으로 공부하는 대학생, 감성적인 분위기, 부드러운 조명, 현실적인 사진 스타일
 <img width="300" height="200" src="https://github.com/user-attachments/assets/aa3e612c-566b-4d86-af66-af7629aa61a6" />
 
 ## Step 3: 고급 기능
 - 스타일 참조: 참조 이미지 업로드 → 해당 스타일로 새 이미지 생성(16:9)
 <img width="300" height="200" alt="image" src="https://github.com/user-attachments/assets/76a1dfb1-75bc-4701-88d5-4f21c0b4f041" />
+
 - Generative Fill : 기존 이미지에서 특정 영역만 AI로 변경/추가(따뜻한 커피잔 추가, 벽 조명 장식 추가)
 <img width="300" height="200" alt="Firefly_Gemini Flash_따뜻한 커피잔 추가, 벽 조명 장식 추가 398993" src="https://github.com/user-attachments/assets/70f3d2cf-b60b-4f1e-8e2a-0a4ab882d649" />
+
 - Text Effects : 텍스트에 특수 효과 적용 (불, 금속, 자연 등/ COFFEE를 gold metal로 넣어서)
 <img width="300" height="200" alt="image" src="https://github.com/user-attachments/assets/c0f5a899-ea85-43a8-923d-5418e56a0656" />
 
@@ -37,9 +39,11 @@
 ## Step 1: 나만의 캐릭터
 > A young Korean female cybersecurity analyst with short black hair, wearing a dark hoodie and smart glasses, standing in a futuristic security lab, blue neon lighting, digital art style.
 <img width="300" height="200" alt="Firefly_Gemini Flash_A young Korean female cybersecurity analyst with short black hair, wearing a dark hoo 398993" src="https://github.com/user-attachments/assets/716f2681-d532-4ec0-be9a-f071fa8d63d1" />
+
 ## Step 2: 풍경 이미지
 A futuristic smart city at night with glowing buildings, flying drones, clean streets, blue and purple neon lights, rainy weather, cyberpunk style, highly detailed
 <img width="300" height="200" alt="Firefly_Gemini Flash_A futuristic smart city at night with glowing buildings, flying drones, clean streets 163873" src="https://github.com/user-attachments/assets/07f9f86a-7fbd-4533-b17e-2c30bb6f5bcd" />
+
 ## Step 3: 제품/로고 디자인
 ###  요구사항
 - 가상의 브랜드 로고 또는 제품 이미지 생성
