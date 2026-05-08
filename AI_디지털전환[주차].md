@@ -42,6 +42,7 @@
 
 ## Step 2: 풍경 이미지
 A futuristic smart city at night with glowing buildings, flying drones, clean streets, blue and purple neon lights, rainy weather, cyberpunk style, highly detailed
+
 <img width="300" height="200" alt="Firefly_Gemini Flash_A futuristic smart city at night with glowing buildings, flying drones, clean streets 163873" src="https://github.com/user-attachments/assets/07f9f86a-7fbd-4533-b17e-2c30bb6f5bcd" />
 
 ## Step 3: 제품/로고 디자인
