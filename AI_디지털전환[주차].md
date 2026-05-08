@@ -37,11 +37,12 @@
 
 # 실습 3: 프롬프트 심화 실습
 ## Step 1: 나만의 캐릭터
-> A young Korean female cybersecurity analyst with short black hair, wearing a dark hoodie and smart glasses, standing in a futuristic security lab, blue neon lighting, digital art style.
+- A young Korean female cybersecurity analyst with short black hair, wearing a dark hoodie and smart glasses, standing in a futuristic security lab, blue neon lighting, digital art style.
+
 <img width="300" height="200" alt="Firefly_Gemini Flash_A young Korean female cybersecurity analyst with short black hair, wearing a dark hoo 398993" src="https://github.com/user-attachments/assets/716f2681-d532-4ec0-be9a-f071fa8d63d1" />
 
 ## Step 2: 풍경 이미지
-A futuristic smart city at night with glowing buildings, flying drones, clean streets, blue and purple neon lights, rainy weather, cyberpunk style, highly detailed
+- A futuristic smart city at night with glowing buildings, flying drones, clean streets, blue and purple neon lights, rainy weather, cyberpunk style, highly detailed
 
 <img width="300" height="200" alt="Firefly_Gemini Flash_A futuristic smart city at night with glowing buildings, flying drones, clean streets 163873" src="https://github.com/user-attachments/assets/07f9f86a-7fbd-4533-b17e-2c30bb6f5bcd" />
 
