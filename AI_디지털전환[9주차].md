@@ -54,20 +54,23 @@
 
 # 실습 4: 종합 프로젝트 아이디어
 ## Week 14 종합 프로젝트 준비
-### 이미지 생성 분야 프로젝트 옵션
-- 브랜드 아이덴티티
-- 주제: LUMÉA (루메아)
-- 스타일: 미니멀/ 고급스러움/ 깨끗한 느낌/ 베이지 / 화이트 / 연한 그린 계열/ 자연 성분 기반의 프리미엄 스킨케어 브랜드
-## 아이디어 메모
-- 관심 주제: 화장품 브랜드 디자인
-- 스타일: 미니멀하고 고급스러운 스타일
-- 프로젝트 주제: 가상의 스킨케어 브랜드 LUMÉA
-- 제작 이미지: 로고, 명함, 포스터, 제품 이미지
-- 기획 의도: 자연주의와 프리미엄 이미지를 전달하는 브랜드 아이덴티티 제작
-<img width="300" height="200" alt="image" src="https://github.com/user-attachments/assets/df72c034-984c-4dcb-9581-3043d9e09d2d" />
-<img width="300" height="200" alt="image" src="https://github.com/user-attachments/assets/efc91278-9ade-400c-b2a2-fea20a272e7d" />
-<img width="200" height="300" alt="image" src="https://github.com/user-attachments/assets/8375d7e8-961f-4c75-92c9-11be25a240ab" />
-<img width="200" height="300" alt="image" src="https://github.com/user-attachments/assets/da3454d4-cc6e-4f9c-a3ab-7ce39ec4c4aa" />
+### 아이디어 메모
+- 주제: 일상의 번거로움을 없애는 미니멀리즘
+- 프로젝트 방향: 가상 브랜드 PURA의 제품 이미지 및 홍보 포스터 제작
+- 관심있는 분야: 일상 생활용품 (주방/욕실)
+- 스타일: 미니멀/심플 (깔끔한 제품 사진)
 
-
-
+# 선택과제
+## 종합 프로넥드 아이디어 1가지 구체화
+-  초음파 식재료 세척기 겸용 바스켓 → 과일이나 채소를 담아두기만 하면
+  미세 진동으로 잔류 농약을 제거해주는 바구니
+- 매일 과일/채소를 씻어야 하는 번거로움과 잔류 농약에 대한 걱정을 동시에
+  해결하는 제품을 생각해봄. 씻는 행위 자체를 "그냥 담아두기만 하면 되는"
+  수준으로 줄이는 것이 핵심 아이디어.
+ 싱크대 또는 조리대에 자연스럽게 어울리는 디자인 고려
+- 디자인은 심플하고 주방에 놓았을 때 인테리어를 해치지 않는 정도의
+  미니멀한 형태
+- 브랜드명: PURA
+- 비주얼 방향: 투명한 물줄기, 싱싱한 과일, 깨끗하고 밝은 주방 분위기
+<img width="2752" height="1536" alt="image" src="https://github.com/user-attachments/assets/eacee0ce-d6ab-4e76-802f-5da364bed0bf" />
+<img width="395" height="1024" alt="image" src="https://github.com/user-attachments/assets/7b63b4e1-7ec0-4c6f-a7fc-2e28e8d69b00" />
