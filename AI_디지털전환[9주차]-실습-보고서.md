@@ -73,7 +73,7 @@
 - 브랜드명: PURA
 - 비주얼 방향: 투명한 물줄기, 싱싱한 과일, 깨끗하고 밝은 주방 분위기
 <img width="300" height="200" alt="image" src="https://github.com/user-attachments/assets/eacee0ce-d6ab-4e76-802f-5da364bed0bf" />
-<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/10f8504a-9afc-4619-9c9b-197a828a1b57" />
+<img width="300" height="200" alt="image" src="https://github.com/user-attachments/assets/dffcbb2f-65a3-4f4e-94d0-f24a24869581" />
 <img width="300" height="150" alt="image" src="https://github.com/user-attachments/assets/86611e87-0d2d-4bab-aaad-f62ce0c68004" />
 
 
